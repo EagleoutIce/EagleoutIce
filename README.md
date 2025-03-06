@@ -15,7 +15,7 @@ A (short and incomplete) list of my LaTeX packages you may find interesting:
 - [uulm-cs-poster](https://github.com/EagleoutIce/uulm-cs-poster), an inofficial poster template for the SP institute at Ulm University
 - [latex-lambda-calculus-visualizer](https://github.com/EagleoutIce/latex-lambda-calculus-visualizer) for nice and funky visualizations of lambda calculus terms
 - [code-animation](https://github.com/EagleoutIce/code-animation) for animating code listings in beamer
-- [TeXCHR](https://github.com/EagleoutIce/TeXCHR), [latex-underline](https://github.com/EagleoutIce/latex-underline), [tikzdoggos](https://github.com/EagleoutIce/tikzdoggos), [color-palettes](https://github.com/EagleoutIce/color-palettes), [ltihie-util](https://github.com/EagleoutIce/lithie-util), ...
+- [TeXCHR](https://github.com/EagleoutIce/TeXCHR), [latex-underline](https://github.com/EagleoutIce/latex-underline), [tikzdoggos](https://github.com/EagleoutIce/tikzdoggos), [color-palettes](https://github.com/EagleoutIce/color-palettes), [lithie-util](https://github.com/EagleoutIce/lithie-util), ...
 
 <details>
   <summary>Public Presentations</summary>
