@@ -17,22 +17,37 @@ A (short and incomplete) list of my LaTeX packages you may find interesting:
 - [code-animation](https://github.com/EagleoutIce/code-animation) for animating code listings in beamer
 - [TeXCHR](https://github.com/EagleoutIce/TeXCHR), [latex-underline](https://github.com/EagleoutIce/latex-underline), [tikzdoggos](https://github.com/EagleoutIce/tikzdoggos), [color-palettes](https://github.com/EagleoutIce/color-palettes), [lithie-util](https://github.com/EagleoutIce/lithie-util), ...
 
-<details>
+<details open>
   <summary>Public Presentations</summary>
 
-* slides for my master's thesis with the [interim presentation](https://github.com/EagleoutIce/ma-slicing-interim) (en):\
-[<img src="https://github.com/EagleoutIce/ma-slicing-interim/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/ma-slicing-interim/gh-pages/noanim_ma-interim-r-slicing.pdf)
-* slides on my seminar presentations [trusting trust](https://github.com/EagleoutIce/slides-rtds-trusting-trust) and [gnu-parallel](https://github.com/EagleoutIce/ccpdp-lightning-ss22-gnu-parallel) (en):\
-[<img src="https://github.com/EagleoutIce/slides-rtds-trusting-trust/blob/gh-pages/preview-1.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/slides-rtds-trusting-trust/gh-pages/noanim-noannot-atvs-presentation.pdf) [<img src="https://github.com/EagleoutIce/ccpdp-lightning-ss22-gnu-parallel/blob/gh-pages/slides/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/ccpdp-lightning-ss22-gnu-parallel/gh-pages/noanim_ccpdp-gnu-parallel.pdf)
-* slides on my [latex introduction](https://github.com/EagleoutIce/slides-latex-basics) (de):\
-[<img src="https://github.com/EagleoutIce/slides-latex-basics/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/slides-latex-basics/gh-pages/latex_folien.pdf) [<img src="https://github.com/EagleoutIce/slides-latex-basics/blob/gh-pages/preview_2-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/slides-latex-basics/gh-pages/latex_2_folien.pdf)
-* slides on my [eidi rep](https://github.com/EagleoutIce/eidi-pseudo-rep20) (de) and [eidi recap](https://github.com/EagleoutIce/christmas-eidi-recap) (de):\
+* my introduction to [static analysis](https://github.com/EagleoutIce/sqa-static-analysis) (en):
+
+[<img src="https://github.com/EagleoutIce/sqa-static-analysis/blob/gh-pages/preview-sa.png?raw=true" width="400"></img>](https://github.com/EagleoutIce/sqa-static-analysis/blob/gh-pages/lecture_static_analysis/static_analysis-noanim.pdf) [<img src="https://github.com/EagleoutIce/sqa-static-analysis/blob/gh-pages/preview-abstract.png?raw=true" width="400"></img>](https://github.com/EagleoutIce/sqa-static-analysis/blob/gh-pages/lecture_abstract_interpretation/abstract_interpretation-noanim.pdf) [<img src="https://github.com/EagleoutIce/sqa-static-analysis/blob/gh-pages/preview-static.png?raw=true" width="400"></img>](https://github.com/EagleoutIce/sqa-static-analysis/blob/gh-pages/lecture_static_analyzers/real_world_sa-noanim.pdf)
+* slides on my [eidi rep](https://github.com/EagleoutIce/eidi-pseudo-rep20) (de) and [eidi recap](https://github.com/EagleoutIce/christmas-eidi-recap) (de):
+
 [<img src="https://github.com/EagleoutIce/eidi-pseudo-rep20/blob/gh-pages/preview-001.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/eidi-pseudo-rep20/gh-pages/slides-eidi-rep.pdf) [<img src="https://github.com/EagleoutIce/christmas-eidi-recap/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/christmas-eidi-recap/gh-pages/noanim-christmas.pdf)
-* small episodes on [recursion](https://github.com/EagleoutIce/Episode-Recursion), [heaps](https://github.com/EagleoutIce/Episode-Heaps), [traversals](https://github.com/EagleoutIce/Episode-Traversierung), and [in-place merge sort](https://github.com/EagleoutIce/Episode-Inplace) (de):\
-[<img src="https://github.com/EagleoutIce/Episode-Recursion/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/Episode-Recursion/gh-pages/noanim_rekursion.pdf) [<img src="https://github.com/EagleoutIce/Episode-Heaps/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/Episode-Heaps/gh-pages/noanim_heap.pdf) [<img src="https://github.com/EagleoutIce/Episode-Traversierung/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/Episode-Traversierung/gh-pages/noanim_traversal.pdf)  [<img src="https://github.com/EagleoutIce/Episode-Inplace/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/Episode-Inplace/gh-pages/noanim_inplace-merge.pdf)
-* slides on my seminars in "introduction to computer science"([ws2021/22](https://github.com/EagleoutIce/uulm-eidi-tut-ws2021-22-slides) and [ss22](https://github.com/EagleoutIce/uulm-eidi-tut-ss2022-slides), de):
-[<img src="https://github.com/EagleoutIce/uulm-eidi-tut-ws2021-22-slides/blob/gh-pages/preview-001.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/uulm-eidi-tut-ws2021-22-slides/gh-pages/all_pdfs/eidi_tut_compact.pdf)
-[<img src="https://github.com/EagleoutIce/uulm-eidi-tut-ss2022-slides/blob/build/preview-001.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/uulm-eidi-tut-ss2022-slides/build/all_pdfs/eidi_tut_compact.pdf)
+
+  <details>
+    <summary>More Presentations</summary>
+
+  * small episodes on [recursion](https://github.com/EagleoutIce/Episode-Recursion), [heaps](https://github.com/EagleoutIce/Episode-Heaps), [traversals](https://github.com/EagleoutIce/Episode-Traversierung), and [in-place merge sort](https://github.com/EagleoutIce/Episode-Inplace) (de):
+
+  [<img src="https://github.com/EagleoutIce/Episode-Recursion/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/Episode-Recursion/gh-pages/noanim_rekursion.pdf) [<img src="https://github.com/EagleoutIce/Episode-Heaps/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/Episode-Heaps/gh-pages/noanim_heap.pdf) [<img src="https://github.com/EagleoutIce/Episode-Traversierung/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/Episode-Traversierung/gh-pages/noanim_traversal.pdf)  [<img src="https://github.com/EagleoutIce/Episode-Inplace/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/Episode-Inplace/gh-pages/noanim_inplace-merge.pdf)
+
+  * slides for my master's thesis with the [interim presentation](https://github.com/EagleoutIce/ma-slicing-interim) (en):
+
+  [<img src="https://github.com/EagleoutIce/ma-slicing-interim/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/ma-slicing-interim/gh-pages/noanim_ma-interim-r-slicing.pdf)
+  * slides on my seminar presentations [trusting trust](https://github.com/EagleoutIce/slides-rtds-trusting-trust) and [gnu-parallel](https://github.com/EagleoutIce/ccpdp-lightning-ss22-gnu-parallel) (en):
+
+  [<img src="https://github.com/EagleoutIce/slides-rtds-trusting-trust/blob/gh-pages/preview-1.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/slides-rtds-trusting-trust/gh-pages/noanim-noannot-atvs-presentation.pdf) [<img src="https://github.com/EagleoutIce/ccpdp-lightning-ss22-gnu-parallel/blob/gh-pages/slides/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/ccpdp-lightning-ss22-gnu-parallel/gh-pages/noanim_ccpdp-gnu-parallel.pdf)
+  * slides on my [latex introduction](https://github.com/EagleoutIce/slides-latex-basics) (de):
+
+  [<img src="https://github.com/EagleoutIce/slides-latex-basics/blob/gh-pages/preview-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/slides-latex-basics/gh-pages/latex_folien.pdf) [<img src="https://github.com/EagleoutIce/slides-latex-basics/blob/gh-pages/preview_2-01.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/slides-latex-basics/gh-pages/latex_2_folien.pdf)
+  * slides on my seminars in "introduction to computer science"([ws2021/22](https://github.com/EagleoutIce/uulm-eidi-tut-ws2021-22-slides) and [ss22](https://github.com/EagleoutIce/uulm-eidi-tut-ss2022-slides), de):
+
+  [<img src="https://github.com/EagleoutIce/uulm-eidi-tut-ws2021-22-slides/blob/gh-pages/preview-001.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/uulm-eidi-tut-ws2021-22-slides/gh-pages/all_pdfs/eidi_tut_compact.pdf)
+  [<img src="https://github.com/EagleoutIce/uulm-eidi-tut-ss2022-slides/blob/build/preview-001.png?raw=true" width="400"/>](https://media.githubusercontent.com/media/EagleoutIce/uulm-eidi-tut-ss2022-slides/build/all_pdfs/eidi_tut_compact.pdf)
+  </details>
 </details>
 <details>
   <summary>Public Documents</summary>
