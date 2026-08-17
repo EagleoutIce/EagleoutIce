@@ -2,7 +2,7 @@
 
 I like penguins and the occasional LaTeX programming. For my current work, it is probably best to check out 
 
-- [flowR](https://github.com/flowr-analysis) a program slicer and analyzer for the R programming language, as well as
+- [flowR](https://flowr-analysis.github.io/flowr/) a program slicer and analyzer for the R programming language, as well as
 - my [OOPLSA '25](https://doi.org/10.1145/3763087) publication as well as the [ASE '24 Tool Demonstration](https://doi.org/10.1145/3691620.3695359), and
 - my [portfolio website](https://eagleoutice.github.io/portfolio/).
 
